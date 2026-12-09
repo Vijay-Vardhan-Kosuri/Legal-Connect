@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FBF9F4;
+    color: #1C1917;
+  }
+}
+
+.legal-card {
+  @apply bg-white border border-legal-border rounded-xl shadow-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-legal-green text-white font-medium text-sm hover:bg-legal-emerald transition-colors disabled:opacity-50;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-legal-gold text-white font-medium text-sm hover:bg-legal-goldDark transition-colors disabled:opacity-50;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-legal-border bg-white text-legal-ink font-medium text-sm hover:bg-legal-sand transition-colors;
+}
+
+.input-field {
+  @apply w-full rounded-lg border border-legal-border bg-white px-3.5 py-2 text-sm text-legal-ink placeholder:text-legal-muted focus:border-legal-green focus:outline-none focus:ring-1 focus:ring-legal-green;
+}

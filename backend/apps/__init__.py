@@ -1,0 +1,1 @@
+"""LegalConnect domain applications package."""

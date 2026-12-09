@@ -1,0 +1,30 @@
+name: Security Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check for committed secrets or .env files
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$|id_rsa|\.pem$'; then
+            echo "Sensitive file committed!"
+            exit 1
+          fi
+      - name: Verify Django security configuration
+        working-directory: backend
+        env:
+          DB_ENGINE: sqlite
+          DJANGO_SECRET_KEY: ci-security-check-key
+        run: |
+          pip install -r requirements.txt
+          python manage.py check

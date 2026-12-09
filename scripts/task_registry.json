@@ -1,0 +1,1216 @@
+{
+  "base_branch": "main",
+  "total_tasks": 110,
+  "tasks": [
+    {
+      "id": "DEV1-PR-001",
+      "owner": "developer_1",
+      "branch": "feat/dev1-001-auth-user-model",
+      "commit_message": "feat(core): Implement custom email-based User and UserProfile models [DEV1-PR-001]",
+      "pr_title": "[DEV1-PR-001] Implement custom email-based User and UserProfile models",
+      "pr_description": "Implements Implement custom email-based User and UserProfile models targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/models.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-002",
+      "owner": "developer_1",
+      "branch": "feat/dev1-002-auth-jwt-login",
+      "commit_message": "feat(core): Add JWT login, refresh, and token blacklisting on logout [DEV1-PR-002]",
+      "pr_title": "[DEV1-PR-002] Add JWT login, refresh, and token blacklisting on logout",
+      "pr_description": "Implements Add JWT login, refresh, and token blacklisting on logout targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-003",
+      "owner": "developer_1",
+      "branch": "feat/dev1-003-auth-register-flow",
+      "commit_message": "feat(core): Implement Client and Lawyer registration with role provisioning [DEV1-PR-003]",
+      "pr_title": "[DEV1-PR-003] Implement Client and Lawyer registration with role provisioning",
+      "pr_description": "Implements Implement Client and Lawyer registration with role provisioning targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/serializers.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-004",
+      "owner": "developer_1",
+      "branch": "feat/dev1-004-auth-email-verify",
+      "commit_message": "feat(core): Add one-time EmailVerificationToken and verification endpoint [DEV1-PR-004]",
+      "pr_title": "[DEV1-PR-004] Add one-time EmailVerificationToken and verification endpoint",
+      "pr_description": "Implements Add one-time EmailVerificationToken and verification endpoint targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-005",
+      "owner": "developer_1",
+      "branch": "feat/dev1-005-auth-password-reset",
+      "commit_message": "feat(core): Implement forgot-password and reset-password token workflow [DEV1-PR-005]",
+      "pr_title": "[DEV1-PR-005] Implement forgot-password and reset-password token workflow",
+      "pr_description": "Implements Implement forgot-password and reset-password token workflow targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-006",
+      "owner": "developer_1",
+      "branch": "feat/dev1-006-auth-change-password",
+      "commit_message": "feat(core): Add authenticated change-password endpoint with validation [DEV1-PR-006]",
+      "pr_title": "[DEV1-PR-006] Add authenticated change-password endpoint with validation",
+      "pr_description": "Implements Add authenticated change-password endpoint with validation targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-007",
+      "owner": "developer_1",
+      "branch": "feat/dev1-007-auth-admin-users",
+      "commit_message": "feat(core): Add Admin user management viewset with suspend and activate [DEV1-PR-007]",
+      "pr_title": "[DEV1-PR-007] Add Admin user management viewset with suspend and activate",
+      "pr_description": "Implements Add Admin user management viewset with suspend and activate targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-008",
+      "owner": "developer_1",
+      "branch": "feat/dev1-008-rbac-role-models",
+      "commit_message": "feat(core): Create Role, Permission, and RolePermission RBAC models [DEV1-PR-008]",
+      "pr_title": "[DEV1-PR-008] Create Role, Permission, and RolePermission RBAC models",
+      "pr_description": "Implements Create Role, Permission, and RolePermission RBAC models targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/permissions/models.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-009",
+      "owner": "developer_1",
+      "branch": "feat/dev1-009-rbac-seed-catalog",
+      "commit_message": "feat(core): Seed 7 enterprise roles and 37 granular module permissions [DEV1-PR-009]",
+      "pr_title": "[DEV1-PR-009] Seed 7 enterprise roles and 37 granular module permissions",
+      "pr_description": "Implements Seed 7 enterprise roles and 37 granular module permissions targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/permissions/services.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-010",
+      "owner": "developer_1",
+      "branch": "feat/dev1-010-rbac-drf-classes",
+      "commit_message": "feat(core): Implement reusable DRF role and object-level permission classes [DEV1-PR-010]",
+      "pr_title": "[DEV1-PR-010] Implement reusable DRF role and object-level permission classes",
+      "pr_description": "Implements Implement reusable DRF role and object-level permission classes targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/permissions/permissions.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-011",
+      "owner": "developer_1",
+      "branch": "feat/dev1-011-rbac-api-endpoints",
+      "commit_message": "feat(core): Expose RBAC role and permission management APIs [DEV1-PR-011]",
+      "pr_title": "[DEV1-PR-011] Expose RBAC role and permission management APIs",
+      "pr_description": "Implements Expose RBAC role and permission management APIs targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/permissions/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-012",
+      "owner": "developer_1",
+      "branch": "feat/dev1-012-lawyers-models",
+      "commit_message": "feat(core): Implement LawyerProfile, Specialization, and Credential models [DEV1-PR-012]",
+      "pr_title": "[DEV1-PR-012] Implement LawyerProfile, Specialization, and Credential models",
+      "pr_description": "Implements Implement LawyerProfile, Specialization, and Credential models targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/lawyers/models.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-013",
+      "owner": "developer_1",
+      "branch": "feat/dev1-013-lawyers-directory-api",
+      "commit_message": "feat(core): Build searchable and filterable public lawyer directory API [DEV1-PR-013]",
+      "pr_title": "[DEV1-PR-013] Build searchable and filterable public lawyer directory API",
+      "pr_description": "Implements Build searchable and filterable public lawyer directory API targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/lawyers/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-014",
+      "owner": "developer_1",
+      "branch": "feat/dev1-014-lawyers-verification",
+      "commit_message": "feat(core): Implement admin lawyer verification approval/rejection workflow [DEV1-PR-014]",
+      "pr_title": "[DEV1-PR-014] Implement admin lawyer verification approval/rejection workflow",
+      "pr_description": "Implements Implement admin lawyer verification approval/rejection workflow targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/lawyers/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-015",
+      "owner": "developer_1",
+      "branch": "feat/dev1-015-lawyers-credentials-api",
+      "commit_message": "feat(core): Add lawyer credential upload and verification status tracking [DEV1-PR-015]",
+      "pr_title": "[DEV1-PR-015] Add lawyer credential upload and verification status tracking",
+      "pr_description": "Implements Add lawyer credential upload and verification status tracking targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/lawyers/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-016",
+      "owner": "developer_1",
+      "branch": "feat/dev1-016-clients-models",
+      "commit_message": "feat(core): Create ClientProfile, LegalAssistantProfile, and SupportTicket models [DEV1-PR-016]",
+      "pr_title": "[DEV1-PR-016] Create ClientProfile, LegalAssistantProfile, and SupportTicket models",
+      "pr_description": "Implements Create ClientProfile, LegalAssistantProfile, and SupportTicket models targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/clients/models.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-017",
+      "owner": "developer_1",
+      "branch": "feat/dev1-017-clients-api",
+      "commit_message": "feat(core): Implement client profile and support ticket REST endpoints [DEV1-PR-017]",
+      "pr_title": "[DEV1-PR-017] Implement client profile and support ticket REST endpoints",
+      "pr_description": "Implements Implement client profile and support ticket REST endpoints targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/clients/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-018",
+      "owner": "developer_1",
+      "branch": "feat/dev1-018-appointments-models",
+      "commit_message": "feat(core): Create AvailabilitySlot and Appointment models [DEV1-PR-018]",
+      "pr_title": "[DEV1-PR-018] Create AvailabilitySlot and Appointment models",
+      "pr_description": "Implements Create AvailabilitySlot and Appointment models targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/appointments/models.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-019",
+      "owner": "developer_1",
+      "branch": "feat/dev1-019-appointments-conflict",
+      "commit_message": "feat(core): Add transaction-safe overlapping appointment conflict detection [DEV1-PR-019]",
+      "pr_title": "[DEV1-PR-019] Add transaction-safe overlapping appointment conflict detection",
+      "pr_description": "Implements Add transaction-safe overlapping appointment conflict detection targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/appointments/serializers.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-020",
+      "owner": "developer_1",
+      "branch": "feat/dev1-020-appointments-booking",
+      "commit_message": "feat(core): Implement appointment booking and client/lawyer scoping [DEV1-PR-020]",
+      "pr_title": "[DEV1-PR-020] Implement appointment booking and client/lawyer scoping",
+      "pr_description": "Implements Implement appointment booking and client/lawyer scoping targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/appointments/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-021",
+      "owner": "developer_1",
+      "branch": "feat/dev1-021-appointments-lifecycle",
+      "commit_message": "feat(core): Add confirm, reject, cancel, reschedule, and complete actions [DEV1-PR-021]",
+      "pr_title": "[DEV1-PR-021] Add confirm, reject, cancel, reschedule, and complete actions",
+      "pr_description": "Implements Add confirm, reject, cancel, reschedule, and complete actions targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/appointments/views.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-022",
+      "owner": "developer_1",
+      "branch": "feat/dev1-022-seed-command",
+      "commit_message": "feat(core): Create idempotent seed_legalconnect management command [DEV1-PR-022]",
+      "pr_title": "[DEV1-PR-022] Create idempotent seed_legalconnect management command",
+      "pr_description": "Implements Create idempotent seed_legalconnect management command targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/apps/accounts/management/commands/seed_legalconnect.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-023",
+      "owner": "developer_1",
+      "branch": "feat/dev1-023-fe-tailwind-theme",
+      "commit_message": "feat(core): Configure LegalConnect green, cream, and gold Tailwind theme [DEV1-PR-023]",
+      "pr_title": "[DEV1-PR-023] Configure LegalConnect green, cream, and gold Tailwind theme",
+      "pr_description": "Implements Configure LegalConnect green, cream, and gold Tailwind theme targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/tailwind.config.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-024",
+      "owner": "developer_1",
+      "branch": "feat/dev1-024-fe-api-client",
+      "commit_message": "feat(core): Build Axios client with JWT Bearer and 401 refresh interceptor [DEV1-PR-024]",
+      "pr_title": "[DEV1-PR-024] Build Axios client with JWT Bearer and 401 refresh interceptor",
+      "pr_description": "Implements Build Axios client with JWT Bearer and 401 refresh interceptor targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/services/api.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-025",
+      "owner": "developer_1",
+      "branch": "feat/dev1-025-fe-auth-context",
+      "commit_message": "feat(core): Implement AuthContext with role and permission helpers [DEV1-PR-025]",
+      "pr_title": "[DEV1-PR-025] Implement AuthContext with role and permission helpers",
+      "pr_description": "Implements Implement AuthContext with role and permission helpers targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/context/AuthContext.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-026",
+      "owner": "developer_1",
+      "branch": "feat/dev1-026-fe-toast-context",
+      "commit_message": "feat(core): Add global ToastContext for user feedback notifications [DEV1-PR-026]",
+      "pr_title": "[DEV1-PR-026] Add global ToastContext for user feedback notifications",
+      "pr_description": "Implements Add global ToastContext for user feedback notifications targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/context/ToastContext.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-027",
+      "owner": "developer_1",
+      "branch": "feat/dev1-027-fe-rbac-nav",
+      "commit_message": "feat(core): Build 7-role dynamic sidebar navigation configuration [DEV1-PR-027]",
+      "pr_title": "[DEV1-PR-027] Build 7-role dynamic sidebar navigation configuration",
+      "pr_description": "Implements Build 7-role dynamic sidebar navigation configuration targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/utils/rbac.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-028",
+      "owner": "developer_1",
+      "branch": "feat/dev1-028-fe-dashboard-layout",
+      "commit_message": "feat(core): Create responsive collapsible DashboardLayout with notifications [DEV1-PR-028]",
+      "pr_title": "[DEV1-PR-028] Create responsive collapsible DashboardLayout with notifications",
+      "pr_description": "Implements Create responsive collapsible DashboardLayout with notifications targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/layouts/DashboardLayout.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-029",
+      "owner": "developer_1",
+      "branch": "feat/dev1-029-fe-landing-page",
+      "commit_message": "feat(core): Build enterprise LegalConnect landing page [DEV1-PR-029]",
+      "pr_title": "[DEV1-PR-029] Build enterprise LegalConnect landing page",
+      "pr_description": "Implements Build enterprise LegalConnect landing page targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/LandingPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-030",
+      "owner": "developer_1",
+      "branch": "feat/dev1-030-fe-login-page",
+      "commit_message": "feat(core): Implement LoginPage with Zod validation and 7-role demo login [DEV1-PR-030]",
+      "pr_title": "[DEV1-PR-030] Implement LoginPage with Zod validation and 7-role demo login",
+      "pr_description": "Implements Implement LoginPage with Zod validation and 7-role demo login targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/LoginPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-031",
+      "owner": "developer_1",
+      "branch": "feat/dev1-031-fe-register-page",
+      "commit_message": "feat(core): Build RegisterPage for Client and Lawyer onboarding [DEV1-PR-031]",
+      "pr_title": "[DEV1-PR-031] Build RegisterPage for Client and Lawyer onboarding",
+      "pr_description": "Implements Build RegisterPage for Client and Lawyer onboarding targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/RegisterPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-032",
+      "owner": "developer_1",
+      "branch": "feat/dev1-032-fe-lawyer-directory",
+      "commit_message": "feat(core): Create LawyerDirectoryPage with city, fee, and specialty filters [DEV1-PR-032]",
+      "pr_title": "[DEV1-PR-032] Create LawyerDirectoryPage with city, fee, and specialty filters",
+      "pr_description": "Implements Create LawyerDirectoryPage with city, fee, and specialty filters targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/LawyerDirectoryPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-033",
+      "owner": "developer_1",
+      "branch": "feat/dev1-033-fe-lawyer-detail",
+      "commit_message": "feat(core): Build LawyerDetailPage with reviews and live booking form [DEV1-PR-033]",
+      "pr_title": "[DEV1-PR-033] Build LawyerDetailPage with reviews and live booking form",
+      "pr_description": "Implements Build LawyerDetailPage with reviews and live booking form targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/LawyerDetailPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-034",
+      "owner": "developer_1",
+      "branch": "feat/dev1-034-fe-appointments-page",
+      "commit_message": "feat(core): Implement AppointmentsPage with lifecycle actions and pay button [DEV1-PR-034]",
+      "pr_title": "[DEV1-PR-034] Implement AppointmentsPage with lifecycle actions and pay button",
+      "pr_description": "Implements Implement AppointmentsPage with lifecycle actions and pay button targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/AppointmentsPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-035",
+      "owner": "developer_1",
+      "branch": "feat/dev1-035-fe-availability-page",
+      "commit_message": "feat(core): Build AvailabilityPage for weekly lawyer consultation slots [DEV1-PR-035]",
+      "pr_title": "[DEV1-PR-035] Build AvailabilityPage for weekly lawyer consultation slots",
+      "pr_description": "Implements Build AvailabilityPage for weekly lawyer consultation slots targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/AvailabilityPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-036",
+      "owner": "developer_1",
+      "branch": "feat/dev1-036-fe-settings-page",
+      "commit_message": "feat(core): Implement Profile Settings page for personal details [DEV1-PR-036]",
+      "pr_title": "[DEV1-PR-036] Implement Profile Settings page for personal details",
+      "pr_description": "Implements Implement Profile Settings page for personal details targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/pages/SettingsPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-037",
+      "owner": "developer_1",
+      "branch": "feat/dev1-037-fe-routing",
+      "commit_message": "feat(core): Configure protected routes and role-aware navigation in App.jsx [DEV1-PR-037]",
+      "pr_title": "[DEV1-PR-037] Configure protected routes and role-aware navigation in App.jsx",
+      "pr_description": "Implements Configure protected routes and role-aware navigation in App.jsx targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/App.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-038",
+      "owner": "developer_1",
+      "branch": "feat/dev1-038-fe-status-badge",
+      "commit_message": "feat(core): Create reusable StatusBadge component for all workflows [DEV1-PR-038]",
+      "pr_title": "[DEV1-PR-038] Create reusable StatusBadge component for all workflows",
+      "pr_description": "Implements Create reusable StatusBadge component for all workflows targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/components/StatusBadge.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-039",
+      "owner": "developer_1",
+      "branch": "feat/dev1-039-fe-stat-card",
+      "commit_message": "feat(core): Create reusable StatCard KPI component [DEV1-PR-039]",
+      "pr_title": "[DEV1-PR-039] Create reusable StatCard KPI component",
+      "pr_description": "Implements Create reusable StatCard KPI component targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/components/StatCard.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-040",
+      "owner": "developer_1",
+      "branch": "feat/dev1-040-fe-empty-state",
+      "commit_message": "feat(core): Create reusable EmptyState placeholder component [DEV1-PR-040]",
+      "pr_title": "[DEV1-PR-040] Create reusable EmptyState placeholder component",
+      "pr_description": "Implements Create reusable EmptyState placeholder component targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/components/EmptyState.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-041",
+      "owner": "developer_1",
+      "branch": "feat/dev1-041-test-auth-unit",
+      "commit_message": "feat(core): Add unit tests for UserManager, profiles, and auth tokens [DEV1-PR-041]",
+      "pr_title": "[DEV1-PR-041] Add unit tests for UserManager, profiles, and auth tokens",
+      "pr_description": "Implements Add unit tests for UserManager, profiles, and auth tokens targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/unit/test_user_manager.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-042",
+      "owner": "developer_1",
+      "branch": "feat/dev1-042-test-rbac-unit",
+      "commit_message": "feat(core): Add unit tests for 7-role RBAC models and permission catalog [DEV1-PR-042]",
+      "pr_title": "[DEV1-PR-042] Add unit tests for 7-role RBAC models and permission catalog",
+      "pr_description": "Implements Add unit tests for 7-role RBAC models and permission catalog targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/unit/test_role_model.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-043",
+      "owner": "developer_1",
+      "branch": "feat/dev1-043-test-lawyers-unit",
+      "commit_message": "feat(core): Add unit tests for LawyerProfile, specializations, and credentials [DEV1-PR-043]",
+      "pr_title": "[DEV1-PR-043] Add unit tests for LawyerProfile, specializations, and credentials",
+      "pr_description": "Implements Add unit tests for LawyerProfile, specializations, and credentials targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/unit/test_lawyer_profile_model.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-044",
+      "owner": "developer_1",
+      "branch": "feat/dev1-044-test-appointments-unit",
+      "commit_message": "feat(core): Add unit tests for appointment numbers and conflict detection [DEV1-PR-044]",
+      "pr_title": "[DEV1-PR-044] Add unit tests for appointment numbers and conflict detection",
+      "pr_description": "Implements Add unit tests for appointment numbers and conflict detection targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/unit/test_conflict_detection_helper.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-045",
+      "owner": "developer_1",
+      "branch": "feat/dev1-045-test-rbac-boundaries",
+      "commit_message": "feat(core): Add RBAC boundary tests for all 7 roles and escalation blocks [DEV1-PR-045]",
+      "pr_title": "[DEV1-PR-045] Add RBAC boundary tests for all 7 roles and escalation blocks",
+      "pr_description": "Implements Add RBAC boundary tests for all 7 roles and escalation blocks targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/rbac/test_rbac_all_roles.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-046",
+      "owner": "developer_1",
+      "branch": "feat/dev1-046-test-auth-api",
+      "commit_message": "feat(core): Add API tests for register, login, logout, and password reset [DEV1-PR-046]",
+      "pr_title": "[DEV1-PR-046] Add API tests for register, login, logout, and password reset",
+      "pr_description": "Implements Add API tests for register, login, logout, and password reset targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/api/test_auth_login_jwt_api.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-047",
+      "owner": "developer_1",
+      "branch": "feat/dev1-047-test-lawyers-api",
+      "commit_message": "feat(core): Add API tests for lawyer directory filters and verification [DEV1-PR-047]",
+      "pr_title": "[DEV1-PR-047] Add API tests for lawyer directory filters and verification",
+      "pr_description": "Implements Add API tests for lawyer directory filters and verification targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/api/test_lawyer_directory_api.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-048",
+      "owner": "developer_1",
+      "branch": "feat/dev1-048-test-appointments-api",
+      "commit_message": "feat(core): Add API tests for booking, rescheduling, and availability [DEV1-PR-048]",
+      "pr_title": "[DEV1-PR-048] Add API tests for booking, rescheduling, and availability",
+      "pr_description": "Implements Add API tests for booking, rescheduling, and availability targeting `main`. Owned by Developer 1.",
+      "files": [
+        "backend/tests/api/test_appointment_booking_api.py"
+      ]
+    },
+    {
+      "id": "DEV1-PR-049",
+      "owner": "developer_1",
+      "branch": "feat/dev1-049-test-fe-components",
+      "commit_message": "feat(core): Add Vitest tests for StatusBadge, StatCard, and EmptyState [DEV1-PR-049]",
+      "pr_title": "[DEV1-PR-049] Add Vitest tests for StatusBadge, StatCard, and EmptyState",
+      "pr_description": "Implements Add Vitest tests for StatusBadge, StatCard, and EmptyState targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/tests/components/StatusBadge.test.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-050",
+      "owner": "developer_1",
+      "branch": "feat/dev1-050-test-fe-rbac-utils",
+      "commit_message": "feat(core): Add Vitest tests for all 7 role navigation menus [DEV1-PR-050]",
+      "pr_title": "[DEV1-PR-050] Add Vitest tests for all 7 role navigation menus",
+      "pr_description": "Implements Add Vitest tests for all 7 role navigation menus targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/tests/utils/rbac_role_client.test.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-051",
+      "owner": "developer_1",
+      "branch": "feat/dev1-051-test-fe-auth-pages",
+      "commit_message": "feat(core): Add Vitest render tests for Landing, Login, and Register pages [DEV1-PR-051]",
+      "pr_title": "[DEV1-PR-051] Add Vitest render tests for Landing, Login, and Register pages",
+      "pr_description": "Implements Add Vitest render tests for Landing, Login, and Register pages targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/tests/pages/LoginPage.test.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-052",
+      "owner": "developer_1",
+      "branch": "feat/dev1-052-test-fe-discovery",
+      "commit_message": "feat(core): Add Vitest tests for LawyerDirectory and Appointments pages [DEV1-PR-052]",
+      "pr_title": "[DEV1-PR-052] Add Vitest tests for LawyerDirectory and Appointments pages",
+      "pr_description": "Implements Add Vitest tests for LawyerDirectory and Appointments pages targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/src/tests/pages/LawyerDirectoryPage.test.jsx"
+      ]
+    },
+    {
+      "id": "DEV1-PR-053",
+      "owner": "developer_1",
+      "branch": "feat/dev1-053-e2e-client-journey",
+      "commit_message": "feat(core): Add Playwright E2E spec for client discovery and booking [DEV1-PR-053]",
+      "pr_title": "[DEV1-PR-053] Add Playwright E2E spec for client discovery and booking",
+      "pr_description": "Implements Add Playwright E2E spec for client discovery and booking targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/e2e/client_journey.spec.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-054",
+      "owner": "developer_1",
+      "branch": "feat/dev1-054-e2e-lawyer-journey",
+      "commit_message": "feat(core): Add Playwright E2E spec for lawyer workspace [DEV1-PR-054]",
+      "pr_title": "[DEV1-PR-054] Add Playwright E2E spec for lawyer workspace",
+      "pr_description": "Implements Add Playwright E2E spec for lawyer workspace targeting `main`. Owned by Developer 1.",
+      "files": [
+        "frontend/e2e/lawyer_journey.spec.js"
+      ]
+    },
+    {
+      "id": "DEV1-PR-055",
+      "owner": "developer_1",
+      "branch": "feat/dev1-055-docs-rbac-guide",
+      "commit_message": "feat(core): Document 7-role RBAC matrix and object-level isolation [DEV1-PR-055]",
+      "pr_title": "[DEV1-PR-055] Document 7-role RBAC matrix and object-level isolation",
+      "pr_description": "Implements Document 7-role RBAC matrix and object-level isolation targeting `main`. Owned by Developer 1.",
+      "files": [
+        "RBAC_DOCUMENTATION.md"
+      ]
+    },
+    {
+      "id": "DEV2-PR-001",
+      "owner": "developer_2",
+      "branch": "feat/dev2-001-cases-models",
+      "commit_message": "feat(ops): Implement CaseCategory, Case, CaseAssignment, CaseNote, and CaseUpdate [DEV2-PR-001]",
+      "pr_title": "[DEV2-PR-001] Implement CaseCategory, Case, CaseAssignment, CaseNote, and CaseUpdate",
+      "pr_description": "Implements Implement CaseCategory, Case, CaseAssignment, CaseNote, and CaseUpdate targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/cases/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-002",
+      "owner": "developer_2",
+      "branch": "feat/dev2-002-cases-api",
+      "commit_message": "feat(ops): Build CaseViewSet with strict lawyer-client-paralegal isolation [DEV2-PR-002]",
+      "pr_title": "[DEV2-PR-002] Build CaseViewSet with strict lawyer-client-paralegal isolation",
+      "pr_description": "Implements Build CaseViewSet with strict lawyer-client-paralegal isolation targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/cases/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-003",
+      "owner": "developer_2",
+      "branch": "feat/dev2-003-cases-workflow",
+      "commit_message": "feat(ops): Add case status transitions, progress tracking, and notes API [DEV2-PR-003]",
+      "pr_title": "[DEV2-PR-003] Add case status transitions, progress tracking, and notes API",
+      "pr_description": "Implements Add case status transitions, progress tracking, and notes API targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/cases/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-004",
+      "owner": "developer_2",
+      "branch": "feat/dev2-004-documents-models",
+      "commit_message": "feat(ops): Implement CaseDocument, DocumentVersion, and DocumentAccessLog [DEV2-PR-004]",
+      "pr_title": "[DEV2-PR-004] Implement CaseDocument, DocumentVersion, and DocumentAccessLog",
+      "pr_description": "Implements Implement CaseDocument, DocumentVersion, and DocumentAccessLog targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/documents/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-005",
+      "owner": "developer_2",
+      "branch": "feat/dev2-005-documents-validation",
+      "commit_message": "feat(ops): Add file extension and size validation for secure uploads [DEV2-PR-005]",
+      "pr_title": "[DEV2-PR-005] Add file extension and size validation for secure uploads",
+      "pr_description": "Implements Add file extension and size validation for secure uploads targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/documents/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-006",
+      "owner": "developer_2",
+      "branch": "feat/dev2-006-documents-api",
+      "commit_message": "feat(ops): Build versioned document upload, download, and audit log endpoints [DEV2-PR-006]",
+      "pr_title": "[DEV2-PR-006] Build versioned document upload, download, and audit log endpoints",
+      "pr_description": "Implements Build versioned document upload, download, and audit log endpoints targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/documents/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-007",
+      "owner": "developer_2",
+      "branch": "feat/dev2-007-hearings-models",
+      "commit_message": "feat(ops): Create Hearing model for court dates and bench tracking [DEV2-PR-007]",
+      "pr_title": "[DEV2-PR-007] Create Hearing model for court dates and bench tracking",
+      "pr_description": "Implements Create Hearing model for court dates and bench tracking targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/hearings/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-008",
+      "owner": "developer_2",
+      "branch": "feat/dev2-008-hearings-api",
+      "commit_message": "feat(ops): Implement role-scoped HearingViewSet for case calendars [DEV2-PR-008]",
+      "pr_title": "[DEV2-PR-008] Implement role-scoped HearingViewSet for case calendars",
+      "pr_description": "Implements Implement role-scoped HearingViewSet for case calendars targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/hearings/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-009",
+      "owner": "developer_2",
+      "branch": "feat/dev2-009-messaging-models",
+      "commit_message": "feat(ops): Create Conversation, Message, and MessageAttachment models [DEV2-PR-009]",
+      "pr_title": "[DEV2-PR-009] Create Conversation, Message, and MessageAttachment models",
+      "pr_description": "Implements Create Conversation, Message, and MessageAttachment models targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/messaging/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-010",
+      "owner": "developer_2",
+      "branch": "feat/dev2-010-messaging-api",
+      "commit_message": "feat(ops): Build threaded messaging API with read/unread tracking [DEV2-PR-010]",
+      "pr_title": "[DEV2-PR-010] Build threaded messaging API with read/unread tracking",
+      "pr_description": "Implements Build threaded messaging API with read/unread tracking targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/messaging/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-011",
+      "owner": "developer_2",
+      "branch": "feat/dev2-011-messaging-ws",
+      "commit_message": "feat(ops): Add Django Channels ChatConsumer for real-time messaging [DEV2-PR-011]",
+      "pr_title": "[DEV2-PR-011] Add Django Channels ChatConsumer for real-time messaging",
+      "pr_description": "Implements Add Django Channels ChatConsumer for real-time messaging targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/messaging/routing.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-012",
+      "owner": "developer_2",
+      "branch": "feat/dev2-012-payments-models",
+      "commit_message": "feat(ops): Implement Payment and Refund models without raw card storage [DEV2-PR-012]",
+      "pr_title": "[DEV2-PR-012] Implement Payment and Refund models without raw card storage",
+      "pr_description": "Implements Implement Payment and Refund models without raw card storage targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/payments/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-013",
+      "owner": "developer_2",
+      "branch": "feat/dev2-013-payments-razorpay",
+      "commit_message": "feat(ops): Add Razorpay test-mode order creation and HMAC verification [DEV2-PR-013]",
+      "pr_title": "[DEV2-PR-013] Add Razorpay test-mode order creation and HMAC verification",
+      "pr_description": "Implements Add Razorpay test-mode order creation and HMAC verification targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/payments/services.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-014",
+      "owner": "developer_2",
+      "branch": "feat/dev2-014-payments-api",
+      "commit_message": "feat(ops): Build payment initiation, verification, and refund processing APIs [DEV2-PR-014]",
+      "pr_title": "[DEV2-PR-014] Build payment initiation, verification, and refund processing APIs",
+      "pr_description": "Implements Build payment initiation, verification, and refund processing APIs targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/payments/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-015",
+      "owner": "developer_2",
+      "branch": "feat/dev2-015-invoicing-models",
+      "commit_message": "feat(ops): Create Invoice model with automatic GST and total calculation [DEV2-PR-015]",
+      "pr_title": "[DEV2-PR-015] Create Invoice model with automatic GST and total calculation",
+      "pr_description": "Implements Create Invoice model with automatic GST and total calculation targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/invoicing/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-016",
+      "owner": "developer_2",
+      "branch": "feat/dev2-016-invoicing-pdf",
+      "commit_message": "feat(ops): Implement ReportLab PDF invoice generator service [DEV2-PR-016]",
+      "pr_title": "[DEV2-PR-016] Implement ReportLab PDF invoice generator service",
+      "pr_description": "Implements Implement ReportLab PDF invoice generator service targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/invoicing/services.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-017",
+      "owner": "developer_2",
+      "branch": "feat/dev2-017-invoicing-api",
+      "commit_message": "feat(ops): Build InvoiceViewSet with PDF download endpoint [DEV2-PR-017]",
+      "pr_title": "[DEV2-PR-017] Build InvoiceViewSet with PDF download endpoint",
+      "pr_description": "Implements Build InvoiceViewSet with PDF download endpoint targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/invoicing/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-018",
+      "owner": "developer_2",
+      "branch": "feat/dev2-018-notifications-models",
+      "commit_message": "feat(ops): Create Notification model for in-app and email alerts [DEV2-PR-018]",
+      "pr_title": "[DEV2-PR-018] Create Notification model for in-app and email alerts",
+      "pr_description": "Implements Create Notification model for in-app and email alerts targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/notifications/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-019",
+      "owner": "developer_2",
+      "branch": "feat/dev2-019-notifications-celery",
+      "commit_message": "feat(ops): Add Celery email task and create_notification helper [DEV2-PR-019]",
+      "pr_title": "[DEV2-PR-019] Add Celery email task and create_notification helper",
+      "pr_description": "Implements Add Celery email task and create_notification helper targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/notifications/tasks.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-020",
+      "owner": "developer_2",
+      "branch": "feat/dev2-020-notifications-ws",
+      "commit_message": "feat(ops): Implement Channels NotificationConsumer and read-all API [DEV2-PR-020]",
+      "pr_title": "[DEV2-PR-020] Implement Channels NotificationConsumer and read-all API",
+      "pr_description": "Implements Implement Channels NotificationConsumer and read-all API targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/notifications/routing.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-021",
+      "owner": "developer_2",
+      "branch": "feat/dev2-021-reviews-models",
+      "commit_message": "feat(ops): Create Review model with automatic lawyer rating recalculation [DEV2-PR-021]",
+      "pr_title": "[DEV2-PR-021] Create Review model with automatic lawyer rating recalculation",
+      "pr_description": "Implements Create Review model with automatic lawyer rating recalculation targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/reviews/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-022",
+      "owner": "developer_2",
+      "branch": "feat/dev2-022-reviews-api",
+      "commit_message": "feat(ops): Add appointment-linked review validation and admin moderation [DEV2-PR-022]",
+      "pr_title": "[DEV2-PR-022] Add appointment-linked review validation and admin moderation",
+      "pr_description": "Implements Add appointment-linked review validation and admin moderation targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/reviews/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-023",
+      "owner": "developer_2",
+      "branch": "feat/dev2-023-analytics-api",
+      "commit_message": "feat(ops): Build Admin, Lawyer, Client, and Finance analytics endpoints [DEV2-PR-023]",
+      "pr_title": "[DEV2-PR-023] Build Admin, Lawyer, Client, and Finance analytics endpoints",
+      "pr_description": "Implements Build Admin, Lawyer, Client, and Finance analytics endpoints targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/analytics/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-024",
+      "owner": "developer_2",
+      "branch": "feat/dev2-024-audit-models",
+      "commit_message": "feat(ops): Create AuditLog and SystemSetting models with indexes [DEV2-PR-024]",
+      "pr_title": "[DEV2-PR-024] Create AuditLog and SystemSetting models with indexes",
+      "pr_description": "Implements Create AuditLog and SystemSetting models with indexes targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/audit/models.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-025",
+      "owner": "developer_2",
+      "branch": "feat/dev2-025-audit-api",
+      "commit_message": "feat(ops): Implement AuditLogViewSet, SystemSettingViewSet, and error handler [DEV2-PR-025]",
+      "pr_title": "[DEV2-PR-025] Implement AuditLogViewSet, SystemSettingViewSet, and error handler",
+      "pr_description": "Implements Implement AuditLogViewSet, SystemSettingViewSet, and error handler targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/apps/audit/views.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-026",
+      "owner": "developer_2",
+      "branch": "feat/dev2-026-fe-dashboard-page",
+      "commit_message": "feat(ops): Build role-aware DashboardPage with Recharts and live KPIs [DEV2-PR-026]",
+      "pr_title": "[DEV2-PR-026] Build role-aware DashboardPage with Recharts and live KPIs",
+      "pr_description": "Implements Build role-aware DashboardPage with Recharts and live KPIs targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/DashboardPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-027",
+      "owner": "developer_2",
+      "branch": "feat/dev2-027-fe-cases-page",
+      "commit_message": "feat(ops): Implement CasesPage with search and case registration modal [DEV2-PR-027]",
+      "pr_title": "[DEV2-PR-027] Implement CasesPage with search and case registration modal",
+      "pr_description": "Implements Implement CasesPage with search and case registration modal targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/CasesPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-028",
+      "owner": "developer_2",
+      "branch": "feat/dev2-028-fe-case-detail",
+      "commit_message": "feat(ops): Build CaseDetailPage with status updates, notes, and timeline [DEV2-PR-028]",
+      "pr_title": "[DEV2-PR-028] Build CaseDetailPage with status updates, notes, and timeline",
+      "pr_description": "Implements Build CaseDetailPage with status updates, notes, and timeline targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/CaseDetailPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-029",
+      "owner": "developer_2",
+      "branch": "feat/dev2-029-fe-documents-page",
+      "commit_message": "feat(ops): Implement DocumentsPage for uploads and secure downloads [DEV2-PR-029]",
+      "pr_title": "[DEV2-PR-029] Implement DocumentsPage for uploads and secure downloads",
+      "pr_description": "Implements Implement DocumentsPage for uploads and secure downloads targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/DocumentsPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-030",
+      "owner": "developer_2",
+      "branch": "feat/dev2-030-fe-calendar-page",
+      "commit_message": "feat(ops): Build CalendarPage for scheduling and viewing court hearings [DEV2-PR-030]",
+      "pr_title": "[DEV2-PR-030] Build CalendarPage for scheduling and viewing court hearings",
+      "pr_description": "Implements Build CalendarPage for scheduling and viewing court hearings targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/CalendarPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-031",
+      "owner": "developer_2",
+      "branch": "feat/dev2-031-fe-messaging-page",
+      "commit_message": "feat(ops): Implement MessagingPage for client-lawyer conversations [DEV2-PR-031]",
+      "pr_title": "[DEV2-PR-031] Implement MessagingPage for client-lawyer conversations",
+      "pr_description": "Implements Implement MessagingPage for client-lawyer conversations targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/MessagingPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-032",
+      "owner": "developer_2",
+      "branch": "feat/dev2-032-fe-billing-page",
+      "commit_message": "feat(ops): Build BillingPage for transactions and PDF invoice downloads [DEV2-PR-032]",
+      "pr_title": "[DEV2-PR-032] Build BillingPage for transactions and PDF invoice downloads",
+      "pr_description": "Implements Build BillingPage for transactions and PDF invoice downloads targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/BillingPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-033",
+      "owner": "developer_2",
+      "branch": "feat/dev2-033-fe-reports-page",
+      "commit_message": "feat(ops): Implement ReportsPage with Recharts analytics visualizations [DEV2-PR-033]",
+      "pr_title": "[DEV2-PR-033] Implement ReportsPage with Recharts analytics visualizations",
+      "pr_description": "Implements Implement ReportsPage with Recharts analytics visualizations targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/ReportsPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-034",
+      "owner": "developer_2",
+      "branch": "feat/dev2-034-fe-admin-verify",
+      "commit_message": "feat(ops): Build AdminVerificationsPage for lawyer credential approval [DEV2-PR-034]",
+      "pr_title": "[DEV2-PR-034] Build AdminVerificationsPage for lawyer credential approval",
+      "pr_description": "Implements Build AdminVerificationsPage for lawyer credential approval targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/AdminVerificationsPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-035",
+      "owner": "developer_2",
+      "branch": "feat/dev2-035-fe-admin-users",
+      "commit_message": "feat(ops): Implement AdminUsersPage for account suspension and activation [DEV2-PR-035]",
+      "pr_title": "[DEV2-PR-035] Implement AdminUsersPage for account suspension and activation",
+      "pr_description": "Implements Implement AdminUsersPage for account suspension and activation targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/AdminUsersPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-036",
+      "owner": "developer_2",
+      "branch": "feat/dev2-036-fe-admin-rbac",
+      "commit_message": "feat(ops): Build AdminRbacAuditPage for role matrix and audit logs [DEV2-PR-036]",
+      "pr_title": "[DEV2-PR-036] Build AdminRbacAuditPage for role matrix and audit logs",
+      "pr_description": "Implements Build AdminRbacAuditPage for role matrix and audit logs targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/pages/AdminRbacAuditPage.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-037",
+      "owner": "developer_2",
+      "branch": "feat/dev2-037-test-cases-unit",
+      "commit_message": "feat(ops): Add unit tests for case numbers, assignments, notes, and updates [DEV2-PR-037]",
+      "pr_title": "[DEV2-PR-037] Add unit tests for case numbers, assignments, notes, and updates",
+      "pr_description": "Implements Add unit tests for case numbers, assignments, notes, and updates targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/unit/test_case_number_generation.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-038",
+      "owner": "developer_2",
+      "branch": "feat/dev2-038-test-documents-unit",
+      "commit_message": "feat(ops): Add unit tests for document validation and access logs [DEV2-PR-038]",
+      "pr_title": "[DEV2-PR-038] Add unit tests for document validation and access logs",
+      "pr_description": "Implements Add unit tests for document validation and access logs targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/unit/test_document_file_validation.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-039",
+      "owner": "developer_2",
+      "branch": "feat/dev2-039-test-payments-unit",
+      "commit_message": "feat(ops): Add unit tests for Razorpay HMAC verification and refunds [DEV2-PR-039]",
+      "pr_title": "[DEV2-PR-039] Add unit tests for Razorpay HMAC verification and refunds",
+      "pr_description": "Implements Add unit tests for Razorpay HMAC verification and refunds targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/unit/test_razorpay_service.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-040",
+      "owner": "developer_2",
+      "branch": "feat/dev2-040-test-invoicing-unit",
+      "commit_message": "feat(ops): Add unit tests for GST calculation and ReportLab PDF output [DEV2-PR-040]",
+      "pr_title": "[DEV2-PR-040] Add unit tests for GST calculation and ReportLab PDF output",
+      "pr_description": "Implements Add unit tests for GST calculation and ReportLab PDF output targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/unit/test_invoice_pdf_generator.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-041",
+      "owner": "developer_2",
+      "branch": "feat/dev2-041-test-case-isolation",
+      "commit_message": "feat(ops): Add RBAC isolation tests for cases, documents, and billing [DEV2-PR-041]",
+      "pr_title": "[DEV2-PR-041] Add RBAC isolation tests for cases, documents, and billing",
+      "pr_description": "Implements Add RBAC isolation tests for cases, documents, and billing targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/rbac/test_case_isolation_client.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-042",
+      "owner": "developer_2",
+      "branch": "feat/dev2-042-test-cases-api",
+      "commit_message": "feat(ops): Add API tests for case CRUD, status updates, and notes [DEV2-PR-042]",
+      "pr_title": "[DEV2-PR-042] Add API tests for case CRUD, status updates, and notes",
+      "pr_description": "Implements Add API tests for case CRUD, status updates, and notes targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/api/test_case_crud_api.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-043",
+      "owner": "developer_2",
+      "branch": "feat/dev2-043-test-documents-api",
+      "commit_message": "feat(ops): Add API tests for document upload and versioning [DEV2-PR-043]",
+      "pr_title": "[DEV2-PR-043] Add API tests for document upload and versioning",
+      "pr_description": "Implements Add API tests for document upload and versioning targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/api/test_document_upload_api.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-044",
+      "owner": "developer_2",
+      "branch": "feat/dev2-044-test-billing-api",
+      "commit_message": "feat(ops): Add API tests for Razorpay payments, refunds, and PDF invoices [DEV2-PR-044]",
+      "pr_title": "[DEV2-PR-044] Add API tests for Razorpay payments, refunds, and PDF invoices",
+      "pr_description": "Implements Add API tests for Razorpay payments, refunds, and PDF invoices targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/api/test_payments_razorpay_api.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-045",
+      "owner": "developer_2",
+      "branch": "feat/dev2-045-test-messaging-api",
+      "commit_message": "feat(ops): Add API tests for conversations, hearings, and reviews [DEV2-PR-045]",
+      "pr_title": "[DEV2-PR-045] Add API tests for conversations, hearings, and reviews",
+      "pr_description": "Implements Add API tests for conversations, hearings, and reviews targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/api/test_messaging_api.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-046",
+      "owner": "developer_2",
+      "branch": "feat/dev2-046-test-integration-flows",
+      "commit_message": "feat(ops): Add end-to-end backend integration tests for core workflows [DEV2-PR-046]",
+      "pr_title": "[DEV2-PR-046] Add end-to-end backend integration tests for core workflows",
+      "pr_description": "Implements Add end-to-end backend integration tests for core workflows targeting `main`. Owned by Developer 2.",
+      "files": [
+        "backend/tests/integration/test_core_flows.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-047",
+      "owner": "developer_2",
+      "branch": "feat/dev2-047-test-fe-ops-pages",
+      "commit_message": "feat(ops): Add Vitest tests for Cases, Documents, Calendar, and Billing [DEV2-PR-047]",
+      "pr_title": "[DEV2-PR-047] Add Vitest tests for Cases, Documents, Calendar, and Billing",
+      "pr_description": "Implements Add Vitest tests for Cases, Documents, Calendar, and Billing targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/tests/pages/CasesPage.test.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-048",
+      "owner": "developer_2",
+      "branch": "feat/dev2-048-test-fe-admin-pages",
+      "commit_message": "feat(ops): Add Vitest tests for Admin, Reports, and Audit pages [DEV2-PR-048]",
+      "pr_title": "[DEV2-PR-048] Add Vitest tests for Admin, Reports, and Audit pages",
+      "pr_description": "Implements Add Vitest tests for Admin, Reports, and Audit pages targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/src/tests/pages/AdminRbacAuditPage.test.jsx"
+      ]
+    },
+    {
+      "id": "DEV2-PR-049",
+      "owner": "developer_2",
+      "branch": "feat/dev2-049-e2e-admin-finance",
+      "commit_message": "feat(ops): Add Playwright E2E specs for Admin and Finance journeys [DEV2-PR-049]",
+      "pr_title": "[DEV2-PR-049] Add Playwright E2E specs for Admin and Finance journeys",
+      "pr_description": "Implements Add Playwright E2E specs for Admin and Finance journeys targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/e2e/admin_journey.spec.js"
+      ]
+    },
+    {
+      "id": "DEV2-PR-050",
+      "owner": "developer_2",
+      "branch": "feat/dev2-050-e2e-paralegal-billing",
+      "commit_message": "feat(ops): Add Playwright E2E specs for Paralegal and Billing journeys [DEV2-PR-050]",
+      "pr_title": "[DEV2-PR-050] Add Playwright E2E specs for Paralegal and Billing journeys",
+      "pr_description": "Implements Add Playwright E2E specs for Paralegal and Billing journeys targeting `main`. Owned by Developer 2.",
+      "files": [
+        "frontend/e2e/paralegal_journey.spec.js"
+      ]
+    },
+    {
+      "id": "DEV2-PR-051",
+      "owner": "developer_2",
+      "branch": "feat/dev2-051-ci-workflows",
+      "commit_message": "feat(ops): Configure GitHub Actions CI, security, and code quality workflows [DEV2-PR-051]",
+      "pr_title": "[DEV2-PR-051] Configure GitHub Actions CI, security, and code quality workflows",
+      "pr_description": "Implements Configure GitHub Actions CI, security, and code quality workflows targeting `main`. Owned by Developer 2.",
+      "files": [
+        ".github/workflows/ci.yml"
+      ]
+    },
+    {
+      "id": "DEV2-PR-052",
+      "owner": "developer_2",
+      "branch": "feat/dev2-052-loc-test-counters",
+      "commit_message": "feat(ops): Add LOC and test-file verification scripts [DEV2-PR-052]",
+      "pr_title": "[DEV2-PR-052] Add LOC and test-file verification scripts",
+      "pr_description": "Implements Add LOC and test-file verification scripts targeting `main`. Owned by Developer 2.",
+      "files": [
+        "scripts/count_loc.py"
+      ]
+    },
+    {
+      "id": "DEV2-PR-053",
+      "owner": "developer_2",
+      "branch": "feat/dev2-053-docs-api-schema",
+      "commit_message": "feat(ops): Write API_DOCUMENTATION.md and DATABASE_SCHEMA.md [DEV2-PR-053]",
+      "pr_title": "[DEV2-PR-053] Write API_DOCUMENTATION.md and DATABASE_SCHEMA.md",
+      "pr_description": "Implements Write API_DOCUMENTATION.md and DATABASE_SCHEMA.md targeting `main`. Owned by Developer 2.",
+      "files": [
+        "API_DOCUMENTATION.md"
+      ]
+    },
+    {
+      "id": "DEV2-PR-054",
+      "owner": "developer_2",
+      "branch": "feat/dev2-054-docs-architecture",
+      "commit_message": "feat(ops): Write ARCHITECTURE.md, SECURITY.md, and TESTING_GUIDE.md [DEV2-PR-054]",
+      "pr_title": "[DEV2-PR-054] Write ARCHITECTURE.md, SECURITY.md, and TESTING_GUIDE.md",
+      "pr_description": "Implements Write ARCHITECTURE.md, SECURITY.md, and TESTING_GUIDE.md targeting `main`. Owned by Developer 2.",
+      "files": [
+        "ARCHITECTURE.md"
+      ]
+    },
+    {
+      "id": "DEV2-PR-055",
+      "owner": "developer_2",
+      "branch": "feat/dev2-055-docs-readme",
+      "commit_message": "feat(ops): Write comprehensive README.md and CONTRIBUTING.md [DEV2-PR-055]",
+      "pr_title": "[DEV2-PR-055] Write comprehensive README.md and CONTRIBUTING.md",
+      "pr_description": "Implements Write comprehensive README.md and CONTRIBUTING.md targeting `main`. Owned by Developer 2.",
+      "files": [
+        "README.md"
+      ]
+    }
+  ]
+}

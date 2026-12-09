@@ -1,0 +1,62 @@
+{
+  "repository": "LegalConnect",
+  "base_branch": "main",
+  "branch_policy": {
+    "allow_develop_branch": false,
+    "allow_static_developer_branches": false,
+    "pr_target_branch": "main",
+    "require_ci_pass_before_merge": true,
+    "allow_force_push": false,
+    "auto_delete_branch": false
+  },
+  "developers": {
+    "developer_1": {
+      "name": "Developer 1",
+      "role": "Core Platform and Client Experience",
+      "token_env_var": "DEVELOPER_1_GITHUB_TOKEN",
+      "branch_prefix": "feat/dev1-",
+      "owned_modules": [
+        "apps/accounts",
+        "apps/permissions",
+        "apps/lawyers",
+        "apps/clients",
+        "apps/appointments",
+        "frontend/src/routes",
+        "frontend/src/context",
+        "frontend/src/components",
+        "frontend/src/pages/LandingPage.jsx",
+        "frontend/src/pages/LoginPage.jsx",
+        "frontend/src/pages/RegisterPage.jsx",
+        "frontend/src/pages/LawyerDirectoryPage.jsx",
+        "frontend/src/pages/LawyerDetailPage.jsx",
+        "frontend/src/pages/AppointmentsPage.jsx",
+        "frontend/src/pages/AvailabilityPage.jsx"
+      ]
+    },
+    "developer_2": {
+      "name": "Developer 2",
+      "role": "Legal Operations and Business Management",
+      "token_env_var": "DEVELOPER_2_GITHUB_TOKEN",
+      "branch_prefix": "feat/dev2-",
+      "owned_modules": [
+        "apps/cases",
+        "apps/documents",
+        "apps/hearings",
+        "apps/messaging",
+        "apps/payments",
+        "apps/invoicing",
+        "apps/notifications",
+        "apps/reviews",
+        "apps/analytics",
+        "apps/audit",
+        "frontend/src/pages/CasesPage.jsx",
+        "frontend/src/pages/CaseDetailPage.jsx",
+        "frontend/src/pages/DocumentsPage.jsx",
+        "frontend/src/pages/CalendarPage.jsx",
+        "frontend/src/pages/MessagingPage.jsx",
+        "frontend/src/pages/BillingPage.jsx",
+        "frontend/src/pages/ReportsPage.jsx"
+      ]
+    }
+  }
+}
